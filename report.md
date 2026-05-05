@@ -25,11 +25,11 @@ A Logistic Regression classifier was trained on these embeddings. The dataset wa
 
 ## Deployment Links
 
-GitHub repository: TO_BE_ADDED
+GitHub repository: https://github.com/anaborealiss/fitness-goal-classifier
 
-Hugging Face dataset: TO_BE_ADDED
+Hugging Face dataset: https://huggingface.co/datasets/anaborealiss/fitness-goal-dataset
 
-Hugging Face demo: TO_BE_ADDED
+Hugging Face demo: https://huggingface.co/spaces/anaborealiss/fitness-goal-classifier
 
 ## Reflection on Using AI
 

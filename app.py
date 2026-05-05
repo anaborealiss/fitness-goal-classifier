@@ -6,7 +6,7 @@ from sentence_transformers import SentenceTransformer
 
 
 # Load information about the model
-with open("models/metadata.json", "r") as file:
+with open("metadata.json", "r") as file:
     metadata = json.load(file)
 
 
@@ -14,10 +14,10 @@ with open("models/metadata.json", "r") as file:
 embedding_model = SentenceTransformer(metadata["embedding_model_name"])
 
 # Load the trained classifier
-classifier = joblib.load("models/classifier.joblib")
+classifier = joblib.load("classifier.joblib")
 
 # Load the label encoder
-label_encoder = joblib.load("models/label_encoder.joblib")
+label_encoder = joblib.load("label_encoder.joblib")
 
 
 # Simple explanations for each class

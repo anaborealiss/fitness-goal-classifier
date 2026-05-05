@@ -115,9 +115,9 @@ Then open the local Gradio link in your browser.
 
 ## Hugging Face Links
 
-Hugging Face dataset: TO_BE_ADDED
+Hugging Face dataset: https://huggingface.co/datasets/anaborealiss/fitness-goal-dataset
 
-Hugging Face demo: TO_BE_ADDED
+Hugging Face demo: https://huggingface.co/spaces/anaborealiss/fitness-goal-classifier
 
 ## Notes
 
