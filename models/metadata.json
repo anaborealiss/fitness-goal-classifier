@@ -1,0 +1,13 @@
+{
+  "embedding_model_name": "sentence-transformers/all-MiniLM-L6-v2",
+  "classifier": "Logistic Regression",
+  "accuracy": 0.85,
+  "labels": [
+    "endurance",
+    "flexibility",
+    "general_health",
+    "muscle_gain",
+    "strength",
+    "weight_loss"
+  ]
+}
